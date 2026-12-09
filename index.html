@@ -57,16 +57,21 @@
       <h3 class="results-subtitle">Qualitative Results</h3>
       <p class="results-intro">Explore predictions and velocity fields at any time, including extrapolation, by playing the video or dragging the timeline.</p>
       <div class="results-card">
-        <div class="case-picker" role="tablist" aria-label="Abdominal cases">
+        <div class="case-picker" role="tablist" aria-label="MRI cases">
           <button class="case-button active" type="button" role="tab" aria-selected="true" aria-controls="case-panel" data-case="1" data-src="assets/case-1-scrub10.mp4" data-poster="assets/case-1-poster.jpg">Case 1</button>
           <button class="case-button" type="button" role="tab" aria-selected="false" aria-controls="case-panel" data-case="2" data-src="assets/case-2-scrub10.mp4" data-poster="assets/case-2-poster.jpg">Case 2</button>
           <button class="case-button" type="button" role="tab" aria-selected="false" aria-controls="case-panel" data-case="3" data-src="assets/case-3-scrub10.mp4" data-poster="assets/case-3-poster.jpg">Case 3</button>
           <button class="case-button" type="button" role="tab" aria-selected="false" aria-controls="case-panel" data-case="4" data-src="assets/case-5-scrub10.mp4" data-poster="assets/case-5-poster.jpg">Case 4</button>
           <button class="case-button" type="button" role="tab" aria-selected="false" aria-controls="case-panel" data-case="5" data-src="assets/case-6-scrub10.mp4" data-poster="assets/case-6-poster.jpg">Case 5</button>
+          <button class="case-button" type="button" role="tab" aria-selected="false" aria-controls="case-panel" data-case="6" data-src="assets/breast-case-6-scrub.mp4" data-poster="assets/breast-case-6-poster.jpg">Case 6</button>
+          <button class="case-button" type="button" role="tab" aria-selected="false" aria-controls="case-panel" data-case="7" data-src="assets/breast-case-7-scrub.mp4" data-poster="assets/breast-case-7-poster.jpg">Case 7</button>
+          <button class="case-button" type="button" role="tab" aria-selected="false" aria-controls="case-panel" data-case="8" data-src="assets/breast-case-8-scrub.mp4" data-poster="assets/breast-case-8-poster.jpg">Case 8</button>
+          <button class="case-button" type="button" role="tab" aria-selected="false" aria-controls="case-panel" data-case="9" data-src="assets/breast-case-9-scrub.mp4" data-poster="assets/breast-case-9-poster.jpg">Case 9</button>
+          <button class="case-button" type="button" role="tab" aria-selected="false" aria-controls="case-panel" data-case="10" data-src="assets/breast-case-10-scrub.mp4" data-poster="assets/breast-case-10-poster.jpg">Case 10</button>
         </div>
-        <div id="case-panel" class="case-panel" role="tabpanel" aria-label="Abdominal result video">
+        <div id="case-panel" class="case-panel" role="tabpanel" aria-label="MRI result video">
           <div class="video-stage">
-            <video id="result-video" preload="none" playsinline poster="assets/case-1-poster.jpg" aria-label="Case 1 abdominal MRI result visualization">Your browser does not support MP4 playback.</video>
+            <video id="result-video" preload="none" playsinline poster="assets/case-1-poster.jpg" aria-label="Case 1 MRI result visualization">Your browser does not support MP4 playback.</video>
             <img id="video-cover" src="assets/case-1-poster.jpg" alt="" aria-hidden="true">
           </div>
           <div class="video-controls">

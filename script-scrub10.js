@@ -57,7 +57,7 @@ function loadCase(button) {
   updatePlayButton();
   playButton.disabled = true;
   progress.setAttribute('aria-disabled', 'true');
-  video.setAttribute('aria-label', `Case ${button.dataset.case} abdominal MRI result visualization`);
+  video.setAttribute('aria-label', `Case ${button.dataset.case} MRI result visualization`);
 
   const source = button.dataset.src;
   if (videoUrls.has(source)) {
