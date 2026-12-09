@@ -56,10 +56,10 @@ section h2 { margin: 0; text-align: center; font-size: clamp(1.55rem, 2.5vw, 2.1
 .model-analysis-section { max-width: 1180px; }
 .analysis-block { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.6fr); align-items: center; gap: 42px; margin: 0 auto 70px; }
 .external-analysis-block { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
-.segmentation-analysis-block { grid-template-columns: minmax(0, .95fr) minmax(0, 1.3fr); align-items: start; }
+.segmentation-analysis-block { display: block; }
+.segmentation-lead { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.3fr); align-items: start; gap: 36px; }
+.segmentation-details { margin-top: 24px; }
 .kinetics-analysis-block { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
-.segmentation-analysis-block .analysis-figure { grid-column: 1; grid-row: 1; }
-.segmentation-analysis-block .analysis-copy { grid-column: 2; grid-row: 1; }
 .analysis-block:last-child { margin-bottom: 0; }
 .analysis-block h3 { margin: 0 0 15px; font-size: clamp(1.3rem, 2vw, 1.7rem); letter-spacing: -0.02em; }
 .analysis-block p { margin: 0 0 18px; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.05rem, 1.55vw, 1.25rem); line-height: 1.7; }
@@ -73,9 +73,7 @@ section h2 { margin: 0; text-align: center; font-size: clamp(1.55rem, 2.5vw, 2.1
 @media (max-width: 800px) {
   .analysis-block { display: block; margin-bottom: 58px; }
   .analysis-copy { margin-bottom: 25px; }
-  .segmentation-analysis-block { display: flex; flex-direction: column; }
-  .segmentation-analysis-block .analysis-figure { order: 0; }
-  .segmentation-analysis-block .analysis-copy { order: 1; }
+  .segmentation-lead { display: block; }
   .segmentation-analysis-block .analysis-figure { margin-bottom: 25px; }
   .segmentation-analysis-block .analysis-copy { margin-bottom: 0; }
 }
