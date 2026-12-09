@@ -7,7 +7,7 @@
   <meta name="robots" content="noindex, nofollow, noarchive">
   <meta name="description" content="Kolmogorov-Arnold Flow Learning for MRI Contrast Enhancement Kinetics World Model.">
   <title>Kolmogorov-Arnold Flow Learning for MRI Contrast Enhancement Kinetics World Model</title>
-  <link rel="stylesheet" href="styles-scrub10.css?v=motivation-figure-880">
+  <link rel="stylesheet" href="styles-scrub10.css?v=quantitative-results-1209">
 </head>
 <body>
   <main>
@@ -53,6 +53,7 @@
     <section class="results-section" aria-labelledby="results-title">
       <h2 id="results-title">Results</h2>
       <div class="heading-rule" aria-hidden="true"></div>
+      <h3 class="results-subtitle">Qualitative Results</h3>
       <p class="results-intro">Explore predictions and velocity fields at any time, including extrapolation, by playing the video or dragging the timeline.</p>
       <div class="results-card">
         <div class="case-picker" role="tablist" aria-label="Abdominal cases">
@@ -74,6 +75,14 @@
             <span id="total-time" class="time-label">0:00</span>
           </div>
         </div>
+      </div>
+      <h3 class="results-subtitle quantitative-title">Quantitative Results</h3>
+      <figure class="quantitative-table">
+        <img src="assets/quantitative-results-table-1209.png" alt="Table I. Quantitative comparison of KAFlow with previous methods on Abdominal and Breast DCE-MRI datasets." loading="lazy">
+      </figure>
+      <div class="quantitative-analysis">
+        <p>As shown in Table I, KAFlow achieves the best overall performance across the Abdominal and Breast DCE-MRI datasets. On the Abdominal DCE-MRI dataset, KAFlow obtains the best results on all evaluated metrics, with PSNR, SSIM, LPIPS, RMSE, and cSSIM of 24.84, 0.7675, 0.2366, 37.84, and 0.9003, respectively. Compared with the strongest prior method, STCL, KAFlow improves SSIM from 0.7406 to 0.7675 and cSSIM from 0.8653 to 0.9003, indicating better spatial structural fidelity and more coherent temporal evolution.</p>
+        <p>On the public Breast DCE-MRI dataset, KAFlow achieves the highest PSNR, SSIM, and cSSIM, with scores of 22.16, 0.5708, and 0.6531, respectively, while obtaining the lowest RMSE of 207.6. These results demonstrate the advantages of KAFlow in reconstruction accuracy, structural preservation, and temporal consistency. Although CCNet reports a lower LPIPS on this dataset, its SSIM and cSSIM are substantially lower than those of KAFlow, with values of 0.4509 and 0.2696, respectively. Therefore, KAFlow achieves better overall performance.</p>
       </div>
     </section>
 
