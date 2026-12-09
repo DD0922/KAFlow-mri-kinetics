@@ -7,7 +7,7 @@
   <meta name="robots" content="noindex, nofollow, noarchive">
   <meta name="description" content="Kolmogorov-Arnold Flow Learning for MRI Contrast Enhancement Kinetics World Model.">
   <title>Kolmogorov-Arnold Flow Learning for MRI Contrast Enhancement Kinetics World Model</title>
-  <link rel="stylesheet" href="styles-scrub10.css?v=velocity-field-caption-1209b">
+  <link rel="stylesheet" href="styles-scrub10.css?v=compact-model-analysis-1209">
 </head>
 <body>
   <main>
@@ -101,19 +101,12 @@
       </div>
 
       <div class="analysis-block segmentation-analysis-block">
-        <div class="segmentation-lead">
-          <figure class="analysis-figure segmentation-figure">
-            <img src="assets/model-analysis-segmentation-1209.png" alt="Boundary errors for pancreas and pancreatic tumor segmentation across generated enhancement times." loading="lazy">
-          </figure>
-          <div class="analysis-copy">
-            <h3>The KAFlow helps to improve the segmentation.</h3>
-            <p>We evaluate the clinical utility of KAFlow on pancreas and pancreatic tumor segmentation. Both experiments use the same network, U-Net, and identical hyperparameters. Hausdorff Distance (HD) and Average Surface Distance (ASD) are used to measure boundary errors, where lower values indicate better segmentation accuracy. For both experiments, the segmentation network was trained for 50 epochs with a batch size of 2.</p>
-          </div>
-        </div>
-        <div class="segmentation-details">
-          <p><strong>(a) Pancreas segmentation.</strong> We apply KAFlow to the non-contrast scans of an external public dataset to generate contrast-enhanced images at different time points. The dataset is divided into 108/27/60 subjects for training, validation, and testing. As shown in panel (a), the generated images reduce both HD and ASD compared with non-contrast MRI. Shorter temporal intervals generally yield better boundary accuracy, indicating that temporally denser enhancement states facilitate pancreas delineation.</p>
-          <p><strong>(b) Pancreatic tumor segmentation.</strong> We further generate contrast-enhanced images for the internal test set and the external dataset for tumor segmentation. The tumor dataset is divided into 111/25/35 subjects for training, validation, and testing. As shown in panel (b), KAFlow similarly reduces HD and ASD, while shorter temporal intervals generally achieve better performance. These results demonstrate that KAFlow’s continuous-time generation capability provides enhancement information at discriminative time points, offering finer cues for tumor boundary delineation.</p>
-        </div>
+        <figure class="analysis-figure segmentation-figure">
+          <img src="assets/model-analysis-segmentation-1209.png" alt="Boundary errors for pancreas and pancreatic tumor segmentation across generated enhancement times." loading="lazy">
+        </figure>
+        <h3>The KAFlow helps to improve the segmentation.</h3>
+        <p><strong>(a) Pancreas segmentation.</strong> We apply KAFlow to the non-contrast scans of an external public dataset to generate contrast-enhanced images at different time points. The dataset is divided into 108/27/60 subjects for training, validation, and testing. As shown in panel (a), the generated images reduce both HD and ASD compared with non-contrast MRI. Shorter temporal intervals generally yield better boundary accuracy, indicating that temporally denser enhancement states facilitate pancreas delineation.</p>
+        <p class="segmentation-tumor"><strong>(b) Pancreatic tumor segmentation.</strong> We further generate contrast-enhanced images for the internal test set and the external dataset for tumor segmentation. The tumor dataset is divided into 111/25/35 subjects for training, validation, and testing. As shown in panel (b), KAFlow similarly reduces HD and ASD, while shorter temporal intervals generally achieve better performance. These results demonstrate that KAFlow’s continuous-time generation capability provides enhancement information at discriminative time points, offering finer cues for tumor boundary delineation.</p>
       </div>
 
       <div class="analysis-block kinetics-analysis-block">
@@ -130,8 +123,8 @@
           <img src="assets/model-analysis-hyperparameters-1209.png" alt="Hyperparameter analysis showing PSNR across hidden dimensions and cSSIM across FlowCR weights." loading="lazy">
         </figure>
         <h3>Hyperparameter analysis.</h3>
-        <p><strong>(a) Analysis of <i>d<sub>h</sub></i>.</strong> As shown in panel (a), performance first improves and then declines as the hidden dimension <i>d<sub>h</sub></i> increases, indicating that the velocity function benefits from increased model capacity only up to a moderate level. When <i>d<sub>h</sub></i> is small, the model has insufficient capacity to represent complex contrast enhancement kinetics and fine-grained spatial structures, resulting in lower PSNR. Increasing <i>d<sub>h</sub></i> improves the nonlinear approximation capability of LatentKAN, allowing it to better capture image details and heterogeneous enhancement patterns. However, an excessively large <i>d<sub>h</sub></i> introduces too many degrees of freedom into the spline parameterization, which may lead to unstable local variations and training-set-specific fitting, thereby weakening generalization and reducing PSNR.</p>
-        <p class="hyperparameter-second"><strong>(b) Analysis of <i>λ<sub>FlowCR</sub></i>.</strong> In panel (b), cSSIM first increases and then decreases as the FlowCR weight <i>λ<sub>FlowCR</sub></i> grows, indicating that temporal consistency requires an appropriate balance between the diffusion objective and the integral-consistency constraint. When <i>λ<sub>FlowCR</sub></i> is small, the training objective is dominated by the diffusion loss, and the shared velocity function receives insufficient supervision from the observed state transitions. Consequently, the predicted phases may exhibit inconsistent temporal evolution, resulting in lower cSSIM. Increasing <i>λ<sub>FlowCR</sub></i> strengthens the agreement between the integrated trajectory and the observed enhancement states, thereby improving temporal consistency. However, an excessively large <i>λ<sub>FlowCR</sub></i> may overemphasize endpoint consistency and restrict the flexibility needed to represent region-specific dynamic variations, eventually reducing cSSIM. These results suggest that a moderate FlowCR weight achieves the best trade-off between temporal consistency and dynamic flexibility.</p>
+        <p><strong>(a) Analysis of <i>d<sub>h</sub></i>.</strong> As shown in panel (a), performance first improves and then declines as the hidden dimension <i>d<sub>h</sub></i> increases, indicating that the velocity function benefits from increased model capacity only up to a moderate level.</p>
+        <p class="hyperparameter-second"><strong>(b) Analysis of <i>λ<sub>FlowCR</sub></i>.</strong> In panel (b), cSSIM first increases and then decreases as the FlowCR weight <i>λ<sub>FlowCR</sub></i> grows, indicating that temporal consistency requires an appropriate balance between the diffusion objective and the integral-consistency constraint.</p>
       </div>
 
       <div class="analysis-block velocity-analysis-block">

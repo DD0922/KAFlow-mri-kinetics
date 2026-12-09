@@ -56,9 +56,8 @@ section h2 { margin: 0; text-align: center; font-size: clamp(1.55rem, 2.5vw, 2.1
 .model-analysis-section { max-width: 1180px; }
 .analysis-block { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.6fr); align-items: center; gap: 42px; margin: 0 auto 70px; }
 .external-analysis-block { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
-.segmentation-analysis-block { display: block; }
-.segmentation-lead { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.3fr); align-items: start; gap: 36px; }
-.segmentation-details { margin-top: 24px; }
+.segmentation-analysis-block { display: flow-root; }
+.segmentation-tumor { clear: both; }
 .kinetics-analysis-block { display: flow-root; }
 .kinetics-second { clear: both; }
 .hyperparameter-analysis-block { display: flow-root; }
@@ -71,18 +70,16 @@ section h2 { margin: 0; text-align: center; font-size: clamp(1.55rem, 2.5vw, 2.1
 .analysis-block p:last-child { margin-bottom: 0; }
 .analysis-figure { width: 100%; margin: 0 auto; text-align: center; }
 .analysis-figure img { display: block; width: 100%; height: auto; margin: 0 auto; }
+.segmentation-analysis-block .segmentation-figure { float: left; width: min(42%, 450px); margin: 0 36px 18px 0; }
 .kinetics-analysis-block .kinetics-figure { float: right; width: min(46%, 500px); margin: 0 0 18px 34px; }
 .hyperparameter-analysis-block .hyperparameter-figure { float: right; width: min(48%, 520px); margin: 0 0 18px 36px; }
 .velocity-analysis-block .velocity-figure { float: right; width: min(48%, 520px); margin: 0 0 18px 36px; }
 .external-table { max-width: 691px; overflow-x: auto; }
 .external-table img { min-width: 500px; }
-.segmentation-figure { max-width: 718px; }
 @media (max-width: 800px) {
   .analysis-block { display: block; margin-bottom: 58px; }
   .analysis-copy { margin-bottom: 25px; }
-  .segmentation-lead { display: block; }
-  .segmentation-analysis-block .analysis-figure { margin-bottom: 25px; }
-  .segmentation-analysis-block .analysis-copy { margin-bottom: 0; }
+  .segmentation-analysis-block .segmentation-figure { float: none; width: 100%; max-width: 450px; margin: 0 auto 25px; }
   .hyperparameter-analysis-block .hyperparameter-figure { float: none; width: 100%; max-width: 520px; margin: 0 auto 25px; }
   .kinetics-analysis-block .kinetics-figure { float: none; width: 100%; max-width: 500px; margin: 0 auto 25px; }
   .velocity-analysis-block .velocity-figure { float: none; width: 100%; max-width: 520px; margin: 0 auto 25px; }
