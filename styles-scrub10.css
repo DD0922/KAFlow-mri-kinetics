@@ -59,23 +59,33 @@ section h2 { margin: 0; text-align: center; font-size: clamp(1.55rem, 2.5vw, 2.1
 .segmentation-analysis-block { display: block; }
 .segmentation-lead { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.3fr); align-items: start; gap: 36px; }
 .segmentation-details { margin-top: 24px; }
-.kinetics-analysis-block { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
+.kinetics-analysis-block { display: flow-root; }
+.kinetics-second { clear: both; }
+.hyperparameter-analysis-block { display: flow-root; }
+.hyperparameter-second { clear: both; }
+.velocity-analysis-block { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: start; }
+.velocity-figure { max-width: 540px; }
 .analysis-block:last-child { margin-bottom: 0; }
 .analysis-block h3 { margin: 0 0 15px; font-size: clamp(1.3rem, 2vw, 1.7rem); letter-spacing: -0.02em; }
 .analysis-block p { margin: 0 0 18px; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.05rem, 1.55vw, 1.25rem); line-height: 1.7; }
 .analysis-block p:last-child { margin-bottom: 0; }
+.analysis-block .velocity-equation { margin: 18px 0; text-align: center; font-family: Georgia, 'Times New Roman', serif; font-size: 1.2em; white-space: nowrap; }
 .analysis-figure { width: 100%; margin: 0 auto; text-align: center; }
 .analysis-figure img { display: block; width: 100%; height: auto; margin: 0 auto; }
+.kinetics-analysis-block .kinetics-figure { float: right; width: min(46%, 500px); margin: 0 0 18px 34px; }
+.hyperparameter-analysis-block .hyperparameter-figure { float: right; width: min(48%, 520px); margin: 0 0 18px 36px; }
 .external-table { max-width: 691px; overflow-x: auto; }
 .external-table img { min-width: 500px; }
 .segmentation-figure { max-width: 718px; }
-.kinetics-figure { max-width: 500px; }
 @media (max-width: 800px) {
   .analysis-block { display: block; margin-bottom: 58px; }
   .analysis-copy { margin-bottom: 25px; }
   .segmentation-lead { display: block; }
   .segmentation-analysis-block .analysis-figure { margin-bottom: 25px; }
   .segmentation-analysis-block .analysis-copy { margin-bottom: 0; }
+  .hyperparameter-analysis-block .hyperparameter-figure { float: none; width: 100%; max-width: 520px; margin: 0 auto 25px; }
+  .kinetics-analysis-block .kinetics-figure { float: none; width: 100%; max-width: 500px; margin: 0 auto 25px; }
+  .analysis-block .velocity-equation { overflow-x: auto; font-size: 1em; }
 }
 .case-picker { display: flex; justify-content: center; flex-wrap: wrap; gap: 9px; padding: 22px 20px; border-bottom: 1px solid var(--line); }
 .case-button { min-width: 82px; border: 1px solid #e0e2e8; background: #fff; color: #606671; border-radius: 999px; padding: 9px 16px; font-size: .91rem; }
