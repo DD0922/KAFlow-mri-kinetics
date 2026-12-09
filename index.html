@@ -7,7 +7,7 @@
   <meta name="robots" content="noindex, nofollow, noarchive">
   <meta name="description" content="Kolmogorov-Arnold Flow Learning for MRI Contrast Enhancement Kinetics World Model.">
   <title>Kolmogorov-Arnold Flow Learning for MRI Contrast Enhancement Kinetics World Model</title>
-  <link rel="stylesheet" href="styles-scrub10.css?v=compact-model-analysis-1209">
+  <link rel="stylesheet" href="styles-scrub10.css?v=hyperparameter-left-1209">
 </head>
 <body>
   <main>
@@ -114,7 +114,7 @@
           <img src="assets/model-analysis-kinetics-1209.png" alt="Time-intensity curves for well-differentiated and poorly differentiated tumors and the pancreas." loading="lazy">
         </figure>
         <h3>Enhancement Patterns and Spatially Varying Kinetics</h3>
-        <p><strong>KAFlow captures different enhancement patterns.</strong> KAFlow extends sparse observations into coherent trajectories, making it possible to recover different enhancement patterns. As shown in panel (a), the well-differentiated tumor exhibits progressive delayed enhancement. Its enhancement is initially weaker than that of the pancreas, but its intensity continues to increase and gradually approaches the pancreatic intensity during the delayed stage, forming a characteristic slowly rising trajectory. In contrast, the poorly differentiated tumor in panel (b) shows only limited early enhancement and remains at a relatively low intensity level, with its time-intensity curve clearly separated from that of the pancreas throughout most of the temporal course. The two cases exhibit distinct enhancement rates, delayed-phase changes, and relative intensity relationships between the tumor and pancreas.</p>
+        <p><strong>KAFlow captures different enhancement patterns.</strong> In panel (a), the well-differentiated tumor shows progressive delayed enhancement, gradually approaching the pancreatic intensity. In panel (b), the poorly differentiated tumor remains weakly enhanced, with an intensity trajectory distinct from that of the pancreas.</p>
         <p class="kinetics-second"><strong>LatentKAN captures spatially different kinetics.</strong> Within each case in panels (a) and (b), the pancreas and tumor exhibit distinct time-intensity trajectories in their rising rates, peak levels, and delayed-phase evolution, indicating spatially heterogeneous kinetics within the same subject. By parameterizing the shared velocity function with position-conditioned spline responses, LatentKAN captures these regional differences through location-specific kinetics.</p>
       </div>
 
@@ -122,9 +122,11 @@
         <figure class="analysis-figure hyperparameter-figure">
           <img src="assets/model-analysis-hyperparameters-1209.png" alt="Hyperparameter analysis showing PSNR across hidden dimensions and cSSIM across FlowCR weights." loading="lazy">
         </figure>
-        <h3>Hyperparameter analysis.</h3>
-        <p><strong>(a) Analysis of <i>d<sub>h</sub></i>.</strong> As shown in panel (a), performance first improves and then declines as the hidden dimension <i>d<sub>h</sub></i> increases, indicating that the velocity function benefits from increased model capacity only up to a moderate level.</p>
-        <p class="hyperparameter-second"><strong>(b) Analysis of <i>λ<sub>FlowCR</sub></i>.</strong> In panel (b), cSSIM first increases and then decreases as the FlowCR weight <i>λ<sub>FlowCR</sub></i> grows, indicating that temporal consistency requires an appropriate balance between the diffusion objective and the integral-consistency constraint.</p>
+        <div class="analysis-copy">
+          <h3>Hyperparameter analysis.</h3>
+          <p><strong>(a) Analysis of <i>d<sub>h</sub></i>.</strong> As shown in panel (a), performance first improves and then declines as the hidden dimension <i>d<sub>h</sub></i> increases, indicating that the velocity function benefits from increased model capacity only up to a moderate level.</p>
+          <p><strong>(b) Analysis of <i>λ<sub>FlowCR</sub></i>.</strong> In panel (b), cSSIM first increases and then decreases as the FlowCR weight <i>λ<sub>FlowCR</sub></i> grows, indicating that temporal consistency requires an appropriate balance between the diffusion objective and the integral-consistency constraint.</p>
+        </div>
       </div>
 
       <div class="analysis-block velocity-analysis-block">
