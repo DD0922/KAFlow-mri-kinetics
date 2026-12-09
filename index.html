@@ -7,7 +7,7 @@
   <meta name="robots" content="noindex, nofollow, noarchive">
   <meta name="description" content="Kolmogorov-Arnold Flow Learning for MRI Contrast Enhancement Kinetics World Model.">
   <title>Kolmogorov-Arnold Flow Learning for MRI Contrast Enhancement Kinetics World Model</title>
-  <link rel="stylesheet" href="styles-scrub10.css?v=quantitative-results-1209">
+  <link rel="stylesheet" href="styles-scrub10.css?v=model-analysis-1209">
 </head>
 <body>
   <main>
@@ -82,7 +82,41 @@
       </figure>
       <div class="quantitative-analysis">
         <p>As shown in Table I, KAFlow achieves the best overall performance across the Abdominal and Breast DCE-MRI datasets. On the Abdominal DCE-MRI dataset, KAFlow obtains the best results on all evaluated metrics, with PSNR, SSIM, LPIPS, RMSE, and cSSIM of 24.84, 0.7675, 0.2366, 37.84, and 0.9003, respectively. Compared with the strongest prior method, STCL, KAFlow improves SSIM from 0.7406 to 0.7675 and cSSIM from 0.8653 to 0.9003, indicating better spatial structural fidelity and more coherent temporal evolution.</p>
-        <p>On the public Breast DCE-MRI dataset, KAFlow achieves the highest PSNR, SSIM, and cSSIM, with scores of 22.16, 0.5708, and 0.6531, respectively, while obtaining the lowest RMSE of 207.6. These results demonstrate the advantages of KAFlow in reconstruction accuracy, structural preservation, and temporal consistency. Although CCNet reports a lower LPIPS on this dataset, its SSIM and cSSIM are substantially lower than those of KAFlow, with values of 0.4509 and 0.2696, respectively. Therefore, KAFlow achieves better overall performance.</p>
+        <p>On the <strong>public</strong> Breast DCE-MRI dataset, KAFlow achieves the highest PSNR, SSIM, and cSSIM, with scores of 22.16, 0.5708, and 0.6531, respectively, while obtaining the lowest RMSE of 207.6. These results demonstrate the advantages of KAFlow in reconstruction accuracy, structural preservation, and temporal consistency. Although CCNet reports a lower LPIPS on this dataset, its SSIM and cSSIM are substantially lower than those of KAFlow, with values of 0.4509 and 0.2696, respectively. Therefore, KAFlow achieves better overall performance.</p>
+      </div>
+    </section>
+
+    <section class="model-analysis-section" aria-labelledby="model-analysis-title">
+      <h2 id="model-analysis-title">Model Analysis</h2>
+      <div class="heading-rule" aria-hidden="true"></div>
+
+      <div class="analysis-block">
+        <h3>Generalization to External Data</h3>
+        <p>On an external abdominal DCE-MRI dataset, KAFlow achieves the best SSIM (0.6131), LPIPS (0.3766), and cSSIM (0.9378). In a blinded study of 40 patients, two radiologists also gave KAFlow the highest spatial (4.100) and temporal (4.025) scores on a five-point scale.</p>
+        <figure class="analysis-figure external-table">
+          <img src="assets/model-analysis-external-table-1209.png" alt="Table II. External abdominal DCE-MRI comparison and blinded reader study." loading="lazy">
+        </figure>
+      </div>
+
+      <div class="analysis-block">
+        <h3>Segmentation Utility</h3>
+        <p>KAFlow-generated contrast-enhanced images reduce Hausdorff Distance and Average Surface Distance for pancreas and pancreatic tumor segmentation compared with non-contrast MRI. Shorter generation intervals generally improve boundary accuracy.</p>
+        <figure class="analysis-figure segmentation-figure">
+          <img src="assets/model-analysis-segmentation-1209.png" alt="Boundary errors for pancreas and pancreatic tumor segmentation across generated enhancement times." loading="lazy">
+        </figure>
+      </div>
+
+      <div class="analysis-block">
+        <h3>Distinct Enhancement Patterns</h3>
+        <p>KAFlow recovers different tumor kinetics from sparse observations: a well-differentiated tumor shows progressive delayed enhancement, while a poorly differentiated tumor remains weakly enhanced relative to the pancreas.</p>
+        <figure class="analysis-figure kinetics-figure">
+          <img src="assets/model-analysis-kinetics-1209.png" alt="Time-intensity curves for well-differentiated and poorly differentiated tumors and the pancreas." loading="lazy">
+        </figure>
+      </div>
+
+      <div class="analysis-block">
+        <h3>Spatially Varying Kinetics</h3>
+        <p>The pancreas and tumor follow different time-intensity trajectories within each case. LatentKAN models these regional differences through position-conditioned spline responses in the shared velocity field.</p>
       </div>
     </section>
 
