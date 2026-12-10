@@ -7,7 +7,7 @@
   <meta name="robots" content="noindex, nofollow, noarchive">
   <meta name="description" content="Kolmogorov-Arnold Flow Learning for MRI Contrast Enhancement Kinetics World Model.">
   <title>Kolmogorov-Arnold Flow Learning for MRI Contrast Enhancement Kinetics World Model</title>
-  <link rel="stylesheet" href="styles-scrub10.css?v=q3-wrap-1210">
+  <link rel="stylesheet" href="styles-scrub10.css?v=coupled-questions-1210">
 </head>
 <body>
   <main>
@@ -40,6 +40,26 @@
       <figure class="figure-one">
         <img src="assets/limitation-motivation-1102.png" alt="Local regularization leads to fragmented kinetics, while a continuous-time flow links kinetics for global continuity" loading="lazy">
       </figure>
+    </section>
+
+    <section class="coupled-questions-section" aria-labelledby="coupled-questions-title">
+      <h2 id="coupled-questions-title">Continuous-time flow raises <span class="coupled-title-accent">two intrinsically coupled questions</span></h2>
+      <div class="heading-rule" aria-hidden="true"></div>
+      <div class="coupled-questions-layout">
+        <figure class="coupled-questions-figure">
+          <img src="assets/kaflow-fig2-coupled-questions.png" alt="Fig. 2: Flow Consistency Regression learns a shared continuous-time flow through integral consistency; LatentKAN uses locally supported B-splines for locally varying kinetics." loading="lazy">
+        </figure>
+        <div class="coupled-questions-copy">
+          <div class="coupled-question">
+            <h3><span class="coupled-flowcr-accent">Q1.</span> How to learn a continuous-time flow without vector-field supervision?</h3>
+            <p><strong class="coupled-flowcr-accent">FlowCR:</strong> Learns a shared latent vector field through integral endpoint consistency to promote globally continuous kinetics.</p>
+          </div>
+          <div class="coupled-question">
+            <h3><span class="coupled-latentkan-accent">Q2.</span> How to parameterize the vector field for locally varying kinetics?</h3>
+            <p><strong class="coupled-latentkan-accent">LatentKAN:</strong> Uses locally supported B-splines to capture locally varying enhancement kinetics.</p>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section class="method-section" aria-labelledby="method-title">
