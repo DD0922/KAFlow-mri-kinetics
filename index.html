@@ -7,7 +7,7 @@
   <meta name="robots" content="noindex, nofollow, noarchive">
   <meta name="description" content="Kolmogorov-Arnold Flow Learning for MRI Contrast Enhancement Kinetics World Model.">
   <title>Kolmogorov-Arnold Flow Learning for MRI Contrast Enhancement Kinetics World Model</title>
-  <link rel="stylesheet" href="styles-scrub10.css?v=differentiation-layout-1210">
+  <link rel="stylesheet" href="styles-scrub10.css?v=model-questions-1210">
 </head>
 <body>
   <main>
@@ -129,14 +129,25 @@
     <section class="model-analysis-section" aria-labelledby="model-analysis-title">
       <h2 id="model-analysis-title">Model Analysis</h2>
       <div class="heading-rule" aria-hidden="true"></div>
+      <p class="model-analysis-intro">To better understand the kinetic modeling capabilities and underlying learning mechanism of KAFlow, we investigate three fundamental questions concerning spatially heterogeneous enhancement kinetics, the learned latent vector field, and the influence of model capacity and flow consistency regularization.</p>
 
       <div class="analysis-block kinetics-analysis-block">
         <figure class="analysis-figure kinetics-figure">
           <img src="assets/model-analysis-kinetics-1209.png" alt="Time-intensity curves for well-differentiated and poorly differentiated tumors and the pancreas." loading="lazy">
         </figure>
-        <h3>Enhancement Patterns and Spatially Varying Kinetics</h3>
+        <h3><span class="question-label">Q1.</span> Can KAFlow capture distinct and spatially heterogeneous enhancement kinetics?</h3>
         <p><strong>KAFlow captures different enhancement patterns.</strong> In panel (a), the well-differentiated tumor shows progressive delayed enhancement, gradually approaching the pancreatic intensity. In panel (b), the poorly differentiated tumor remains weakly enhanced, with an intensity trajectory distinct from that of the pancreas.</p>
         <p class="kinetics-second"><strong>LatentKAN captures spatially different kinetics.</strong> Within each case in panels (a) and (b), the pancreas and tumor exhibit distinct time-intensity trajectories in their rising rates, peak levels, and delayed-phase evolution, indicating spatially heterogeneous kinetics within the same subject. By parameterizing the shared velocity function with position-conditioned spline responses, LatentKAN captures these regional differences through location-specific kinetics.</p>
+        <p class="key-finding"><strong>Key Finding:</strong> KAFlow captures distinct enhancement patterns across lesions and spatially heterogeneous kinetics within individual subjects.</p>
+      </div>
+
+      <div class="analysis-block velocity-analysis-block">
+        <figure class="analysis-figure velocity-figure">
+          <img src="assets/model-analysis-velocity-field-1209b.png" alt="Four sampled abdominal MRI locations and their distinct latent vector-field magnitudes over time." loading="lazy">
+        </figure>
+        <h3><span class="question-label">Q2.</span> What does the learned latent vector field reveal about enhancement kinetics?</h3>
+        <p>Spatially and temporally varying responses of the shared latent vector field. Colored markers on the abdominal MRI slice indicate four sampled spatial locations, and the corresponding curves show the L<sub>2</sub> norm of the shared latent vector field at different acquisition times. The distinct temporal patterns illustrate the ability of LatentKAN to characterize locally varying enhancement kinetics.</p>
+        <p class="key-finding"><strong>Key Finding:</strong> The shared latent vector field exhibits spatially and temporally varying responses, illustrating LatentKAN's ability to characterize locally varying enhancement dynamics.</p>
       </div>
 
       <div class="analysis-block hyperparameter-analysis-block">
@@ -144,18 +155,11 @@
           <img src="assets/model-analysis-hyperparameters-1209.png" alt="Hyperparameter analysis showing PSNR across hidden dimensions and cSSIM across FlowCR weights." loading="lazy">
         </figure>
         <div class="analysis-copy">
-          <h3>Hyperparameter Analysis</h3>
+          <h3><span class="question-label">Q3.</span> How do LatentKAN capacity and FlowCR regularization affect model performance?</h3>
           <p><strong>(a) Analysis of <i>d<sub>h</sub></i>.</strong> As shown in panel (a), performance first improves and then declines as the hidden dimension <i>d<sub>h</sub></i> increases, indicating that the velocity function benefits from increased model capacity only up to a moderate level.</p>
           <p><strong>(b) Analysis of <i>λ<sub>FlowCR</sub></i>.</strong> In panel (b), cSSIM first increases and then decreases as the FlowCR weight <i>λ<sub>FlowCR</sub></i> grows, indicating that temporal consistency requires an appropriate balance between the diffusion objective and the integral-consistency constraint.</p>
+          <p class="key-finding"><strong>Key Finding:</strong> Effective kinetic modeling requires an appropriate balance between model capacity and flow consistency regularization.</p>
         </div>
-      </div>
-
-      <div class="analysis-block velocity-analysis-block">
-        <figure class="analysis-figure velocity-figure">
-          <img src="assets/model-analysis-velocity-field-1209b.png" alt="Four sampled abdominal MRI locations and their distinct latent vector-field magnitudes over time." loading="lazy">
-        </figure>
-        <h3>Analysis of the Latent Vector Field</h3>
-        <p>Spatially and temporally varying responses of the shared latent vector field. Colored markers on the abdominal MRI slice indicate four sampled spatial locations, and the corresponding curves show the L<sub>2</sub> norm of the shared latent vector field at different acquisition times. The distinct temporal patterns illustrate the ability of LatentKAN to characterize locally varying enhancement kinetics.</p>
       </div>
     </section>
 
