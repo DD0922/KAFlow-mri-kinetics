@@ -54,7 +54,7 @@ section h2 { margin: 0; text-align: center; font-size: clamp(1.55rem, 2.5vw, 2.1
 .quantitative-analysis { max-width: 1010px; margin: 36px auto 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.05rem, 1.55vw, 1.25rem); line-height: 1.8; }
 .quantitative-analysis p { margin: 0 0 24px; }
 .model-analysis-section { max-width: 1180px; }
-.model-analysis-intro { max-width: 1010px; margin: 0 auto 46px; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.05rem, 1.55vw, 1.25rem); line-height: 1.8; }
+.analysis-intro { margin: 0 0 46px; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.05rem, 1.55vw, 1.25rem); line-height: 1.8; }
 .model-analysis-section .question-label,
 .model-analysis-section .key-finding strong { color: var(--accent); }
 .model-analysis-section .key-finding { margin-top: 22px; }
