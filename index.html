@@ -92,13 +92,13 @@
       </div>
     </section>
 
-    <section class="model-analysis-section" aria-labelledby="model-analysis-title">
-      <h2 id="model-analysis-title">Model Analysis</h2>
+    <section class="clinical-potential-section" aria-labelledby="clinical-potential-title">
+      <h2 id="clinical-potential-title">KAFlow Demonstrates Strong Clinical Potential</h2>
       <div class="heading-rule" aria-hidden="true"></div>
 
       <div class="analysis-block external-analysis-block">
         <div class="analysis-copy">
-          <h3>Generalization to External Data</h3>
+          <h3>Generalization to External Data and Radiologist Evaluation</h3>
           <p>On an external abdominal DCE-MRI dataset, KAFlow achieves the best SSIM (0.6131), LPIPS (0.3766), and cSSIM (0.9378). In a blinded study of 40 patients, two radiologists also gave KAFlow the highest spatial (4.100) and temporal (4.025) scores on a five-point scale.</p>
         </div>
         <figure class="analysis-figure external-table">
@@ -110,10 +110,25 @@
         <figure class="analysis-figure segmentation-figure">
           <img src="assets/model-analysis-segmentation-1209.png" alt="Boundary errors for pancreas and pancreatic tumor segmentation across generated enhancement times." loading="lazy">
         </figure>
-        <h3>The KAFlow helps to improve the segmentation.</h3>
+        <h3>KAFlow Improves Organ and Tumor Segmentation</h3>
         <p><strong>(a) Pancreas segmentation.</strong> We apply KAFlow to the non-contrast scans of an external public dataset to generate contrast-enhanced images at different time points. As shown in panel (a), the generated images reduce both HD and ASD compared with non-contrast MRI. Shorter temporal intervals generally yield better boundary accuracy, indicating that temporally denser enhancement states facilitate pancreas delineation.</p>
         <p class="segmentation-tumor"><strong>(b) Pancreatic tumor segmentation.</strong> We further generate contrast-enhanced images for the internal test set and the external dataset for tumor segmentation. As shown in panel (b), KAFlow similarly reduces HD and ASD, while shorter temporal intervals generally achieve better performance. These results demonstrate that KAFlow’s continuous-time generation capability provides enhancement information at discriminative time points, offering finer cues for tumor boundary delineation.</p>
       </div>
+
+      <div class="analysis-block differentiation-analysis-block">
+        <div class="analysis-copy">
+          <h3>KAFlow Shows Strong Potential for Differentiating Benign and Malignant Breast Lesions</h3>
+          <p>KAFlow not only enables breast contrast-enhanced image generation at arbitrary time points but also captures distinct temporal enhancement kinetics across different lesions. This flexible time-controllable generation capability, together with the preservation of clinically relevant spatiotemporal enhancement characteristics, suggests that KAFlow has the capability to provide more flexible imaging information for lesion enhancement characterization at different time points and the potential to facilitate the differentiation of benign and malignant breast lesions.</p>
+        </div>
+        <figure class="analysis-figure differentiation-figure">
+          <img src="assets/model-analysis-breast-differentiation-1210.png?v=1210b" alt="Breast lesion examples with predicted contrast enhancement at multiple time points and time-intensity curves for benign and malignant lesions." loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section class="model-analysis-section" aria-labelledby="model-analysis-title">
+      <h2 id="model-analysis-title">Model Analysis</h2>
+      <div class="heading-rule" aria-hidden="true"></div>
 
       <div class="analysis-block kinetics-analysis-block">
         <figure class="analysis-figure kinetics-figure">
@@ -124,22 +139,12 @@
         <p class="kinetics-second"><strong>LatentKAN captures spatially different kinetics.</strong> Within each case in panels (a) and (b), the pancreas and tumor exhibit distinct time-intensity trajectories in their rising rates, peak levels, and delayed-phase evolution, indicating spatially heterogeneous kinetics within the same subject. By parameterizing the shared velocity function with position-conditioned spline responses, LatentKAN captures these regional differences through location-specific kinetics.</p>
       </div>
 
-      <div class="analysis-block differentiation-analysis-block">
-        <div class="analysis-copy">
-          <h3>Strong potential for assisting in differentiation.</h3>
-          <p>KAFlow not only enables breast contrast-enhanced image generation at arbitrary time points but also captures distinct temporal enhancement kinetics across different lesions. This flexible time-controllable generation capability, together with the preservation of clinically relevant spatiotemporal enhancement characteristics, suggests that KAFlow has the capability to provide more flexible imaging information for lesion enhancement characterization at different time points and the potential to facilitate the differentiation of benign and malignant breast lesions.</p>
-        </div>
-        <figure class="analysis-figure differentiation-figure">
-          <img src="assets/model-analysis-breast-differentiation-1210.png?v=1210b" alt="Breast lesion examples with predicted contrast enhancement at multiple time points and time-intensity curves for benign and malignant lesions." loading="lazy">
-        </figure>
-      </div>
-
       <div class="analysis-block hyperparameter-analysis-block">
         <figure class="analysis-figure hyperparameter-figure">
           <img src="assets/model-analysis-hyperparameters-1209.png" alt="Hyperparameter analysis showing PSNR across hidden dimensions and cSSIM across FlowCR weights." loading="lazy">
         </figure>
         <div class="analysis-copy">
-          <h3>Hyperparameter analysis.</h3>
+          <h3>Hyperparameter Analysis</h3>
           <p><strong>(a) Analysis of <i>d<sub>h</sub></i>.</strong> As shown in panel (a), performance first improves and then declines as the hidden dimension <i>d<sub>h</sub></i> increases, indicating that the velocity function benefits from increased model capacity only up to a moderate level.</p>
           <p><strong>(b) Analysis of <i>λ<sub>FlowCR</sub></i>.</strong> In panel (b), cSSIM first increases and then decreases as the FlowCR weight <i>λ<sub>FlowCR</sub></i> grows, indicating that temporal consistency requires an appropriate balance between the diffusion objective and the integral-consistency constraint.</p>
         </div>
@@ -149,7 +154,7 @@
         <figure class="analysis-figure velocity-figure">
           <img src="assets/model-analysis-velocity-field-1209b.png" alt="Four sampled abdominal MRI locations and their distinct latent vector-field magnitudes over time." loading="lazy">
         </figure>
-        <h3>Analysis of the latent vector field.</h3>
+        <h3>Analysis of the Latent Vector Field</h3>
         <p>Spatially and temporally varying responses of the shared latent vector field. Colored markers on the abdominal MRI slice indicate four sampled spatial locations, and the corresponding curves show the L<sub>2</sub> norm of the shared latent vector field at different acquisition times. The distinct temporal patterns illustrate the ability of LatentKAN to characterize locally varying enhancement kinetics.</p>
       </div>
     </section>
