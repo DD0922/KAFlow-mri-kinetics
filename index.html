@@ -7,7 +7,7 @@
   <meta name="robots" content="noindex, nofollow, noarchive">
   <meta name="description" content="Kolmogorov-Arnold Flow Learning for MRI Contrast Enhancement Kinetics World Model.">
   <title>Kolmogorov-Arnold Flow Learning for MRI Contrast Enhancement Kinetics World Model</title>
-  <link rel="stylesheet" href="styles-scrub10.css?v=hyperparameter-left-1209">
+  <link rel="stylesheet" href="styles-scrub10.css?v=breast-differentiation-1210">
 </head>
 <body>
   <main>
@@ -122,6 +122,14 @@
         <h3>Enhancement Patterns and Spatially Varying Kinetics</h3>
         <p><strong>KAFlow captures different enhancement patterns.</strong> In panel (a), the well-differentiated tumor shows progressive delayed enhancement, gradually approaching the pancreatic intensity. In panel (b), the poorly differentiated tumor remains weakly enhanced, with an intensity trajectory distinct from that of the pancreas.</p>
         <p class="kinetics-second"><strong>LatentKAN captures spatially different kinetics.</strong> Within each case in panels (a) and (b), the pancreas and tumor exhibit distinct time-intensity trajectories in their rising rates, peak levels, and delayed-phase evolution, indicating spatially heterogeneous kinetics within the same subject. By parameterizing the shared velocity function with position-conditioned spline responses, LatentKAN captures these regional differences through location-specific kinetics.</p>
+      </div>
+
+      <div class="analysis-block differentiation-analysis-block">
+        <h3>Strong potential for assisting in differentiation.</h3>
+        <p>KAFlow not only enables breast contrast-enhanced image generation at arbitrary time points but also captures distinct temporal enhancement kinetics across different lesions. This flexible time-controllable generation capability, together with the preservation of clinically relevant spatiotemporal enhancement characteristics, suggests that KAFlow has the capability to provide more flexible imaging information for lesion enhancement characterization at different time points and the potential to facilitate the differentiation of benign and malignant breast lesions.</p>
+        <figure class="analysis-figure differentiation-figure">
+          <img src="assets/model-analysis-breast-differentiation-1210.png" alt="Breast lesion examples with predicted contrast enhancement at multiple time points and time-intensity curves for benign and malignant lesions." loading="lazy">
+        </figure>
       </div>
 
       <div class="analysis-block hyperparameter-analysis-block">
