@@ -66,7 +66,8 @@ section h2 { margin: 0; text-align: center; font-size: clamp(1.55rem, 2.5vw, 2.1
 .kinetics-second { clear: both; }
 .differentiation-analysis-block { grid-template-columns: minmax(0, .9fr) minmax(0, 1.3fr); align-items: start; gap: 36px; }
 .differentiation-figure { max-width: 660px; }
-.hyperparameter-analysis-block { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: start; gap: 36px; }
+.hyperparameter-analysis-block { display: flow-root; }
+.hyperparameter-flowcr { clear: both; }
 .velocity-analysis-block { display: flow-root; }
 .analysis-block:last-child { margin-bottom: 0; }
 .analysis-block h3 { margin: 0 0 15px; font-size: clamp(1.3rem, 2vw, 1.7rem); letter-spacing: -0.02em; }
@@ -77,7 +78,7 @@ section h2 { margin: 0; text-align: center; font-size: clamp(1.55rem, 2.5vw, 2.1
 .analysis-figure img { display: block; width: 100%; height: auto; margin: 0 auto; }
 .segmentation-analysis-block .segmentation-figure { float: left; width: min(42%, 450px); margin: 0 36px 18px 0; }
 .kinetics-analysis-block .kinetics-figure { float: right; width: min(46%, 500px); margin: 0 0 18px 34px; }
-.hyperparameter-analysis-block .hyperparameter-figure { max-width: 520px; }
+.hyperparameter-analysis-block .hyperparameter-figure { float: left; width: min(46%, 520px); margin: 0 36px 18px 0; }
 .velocity-analysis-block .velocity-figure { float: right; width: min(48%, 520px); margin: 0 0 18px 36px; }
 .external-table { max-width: 691px; overflow-x: auto; }
 .external-table img { min-width: 500px; }
@@ -86,7 +87,6 @@ section h2 { margin: 0; text-align: center; font-size: clamp(1.55rem, 2.5vw, 2.1
   .analysis-copy { margin-bottom: 25px; }
   .segmentation-analysis-block .segmentation-figure { float: none; width: 100%; max-width: 450px; margin: 0 auto 25px; }
   .hyperparameter-analysis-block .hyperparameter-figure { float: none; width: 100%; max-width: 520px; margin: 0 auto 25px; }
-  .hyperparameter-analysis-block .analysis-copy { margin-bottom: 0; }
   .kinetics-analysis-block .kinetics-figure { float: none; width: 100%; max-width: 500px; margin: 0 auto 25px; }
   .velocity-analysis-block .velocity-figure { float: none; width: 100%; max-width: 520px; margin: 0 auto 25px; }
 }
