@@ -121,9 +121,10 @@ section h2 { margin: 0; text-align: center; font-size: clamp(1.55rem, 2.5vw, 2.1
 .coupled-questions-figure img { display: block; width: 100%; height: auto; }
 .coupled-questions-copy { display: grid; gap: 32px; min-width: 0; }
 .coupled-question h3 { margin: 0 0 14px; font-size: clamp(1.3rem, 2vw, 1.7rem); line-height: 1.28; letter-spacing: -0.02em; }
-.coupled-question p, .coupled-questions-summary { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.05rem, 1.55vw, 1.25rem); line-height: 1.8; }
+.coupled-question p, .coupled-latentkan-solution, .coupled-questions-summary { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.05rem, 1.55vw, 1.25rem); line-height: 1.8; }
 .coupled-question p + p { margin-top: 12px; }
-.coupled-questions-summary { max-width: 1010px; margin: 25px auto 0; text-align: center; }
+.coupled-latentkan-solution { margin-top: 14px; }
+.coupled-questions-summary { margin-top: 12px; text-align: left; }
 .coupled-flowcr-accent { color: #287f8a; }
 .coupled-latentkan-accent { color: #a95a5f; }
 
