@@ -116,18 +116,17 @@ section h2 { margin: 0; text-align: center; font-size: clamp(1.55rem, 2.5vw, 2.1
 .figure-one img, .method-figure img { display: block; width: 100%; height: auto; border: 1px solid #eceef1; }
 .figure-one figcaption { margin-top: 11px; text-align: center; color: var(--muted); font-size: .85rem; }
 .coupled-title-accent { background: linear-gradient(105deg, #7659a8, #287f8a); color: transparent; background-clip: text; -webkit-background-clip: text; }
-.coupled-questions-layout { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; gap: 48px; }
-.coupled-questions-figure { width: 100%; margin: 0; }
+.coupled-questions-figure { max-width: 760px; margin: 0 auto; }
 .coupled-questions-figure img { display: block; width: 100%; height: auto; }
-.coupled-questions-copy { display: grid; gap: 34px; }
+.coupled-questions-copy { display: grid; gap: 32px; max-width: 1010px; margin: 0 auto 38px; }
 .coupled-question h3 { margin: 0 0 14px; font-size: clamp(1.3rem, 2vw, 1.7rem); line-height: 1.28; letter-spacing: -0.02em; }
-.coupled-question p { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.05rem, 1.55vw, 1.25rem); line-height: 1.7; }
+.coupled-question p, .coupled-questions-summary { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.05rem, 1.55vw, 1.25rem); line-height: 1.8; }
+.coupled-question p + p { margin-top: 12px; }
+.coupled-questions-summary { max-width: 1010px; margin: 25px auto 0; text-align: center; }
 .coupled-flowcr-accent { color: #287f8a; }
 .coupled-latentkan-accent { color: #a95a5f; }
 
 @media (max-width: 800px) {
-  .coupled-questions-layout { grid-template-columns: 1fr; gap: 28px; }
-  .coupled-questions-figure { max-width: 480px; margin: 0 auto; }
   .coupled-questions-copy { gap: 28px; }
 }
 
