@@ -4,6 +4,7 @@
   --muted: #656b76;
   --line: #e2e5ea;
   --accent: #8572ae;
+  --prose-width: 1010px;
 }
 
 * { box-sizing: border-box; }
@@ -43,22 +44,22 @@ section { max-width: 1180px; margin: 0 auto; padding: 0 28px 80px; }
 section h2 { margin: 0; text-align: center; font-size: clamp(1.55rem, 2.5vw, 2.1rem); letter-spacing: -0.025em; }
 .heading-rule { width: 50px; height: 2px; background: var(--accent); margin: 17px auto 38px; }
 .comparison-video { display: block; width: 100%; max-width: 1000px; height: auto; margin: 0 auto; background: #07111f; }
-.comparison-text { max-width: 1010px; margin: 32px auto 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.05rem, 1.55vw, 1.25rem); line-height: 1.8; }
+.comparison-text { max-width: var(--prose-width); margin: 32px auto 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.05rem, 1.55vw, 1.25rem); line-height: 1.8; }
 .results-section .heading-rule { margin-bottom: 16px; }
 .results-subtitle { margin: 0 0 15px; text-align: center; font-size: clamp(1.3rem, 2vw, 1.7rem); letter-spacing: -0.02em; }
-.results-intro { margin: 0 auto 30px; color: var(--muted); font-size: clamp(1.05rem, 1.55vw, 1.25rem); line-height: 1.5; text-align: center; }
+.results-intro { max-width: var(--prose-width); margin: 0 auto 30px; color: var(--muted); font-size: clamp(1.05rem, 1.55vw, 1.25rem); line-height: 1.5; text-align: center; }
 .results-card { border: 1px solid var(--line); border-radius: 16px; background: #fbfbfd; box-shadow: 0 10px 35px #26334a0b; overflow: hidden; }
 .quantitative-title { margin: 70px 0 28px; }
 .quantitative-table { margin: 0 auto; overflow-x: auto; }
 .quantitative-table img { display: block; width: 100%; min-width: 1000px; height: auto; }
-.quantitative-analysis { max-width: 1010px; margin: 36px auto 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.05rem, 1.55vw, 1.25rem); line-height: 1.8; }
+.quantitative-analysis { max-width: var(--prose-width); margin: 36px auto 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.05rem, 1.55vw, 1.25rem); line-height: 1.8; }
 .quantitative-analysis p { margin: 0 0 24px; }
 .model-analysis-section { max-width: 1180px; }
-.analysis-intro { margin: 0 0 46px; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.05rem, 1.55vw, 1.25rem); line-height: 1.8; }
+.analysis-intro { max-width: var(--prose-width); margin: 0 auto 46px; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.05rem, 1.55vw, 1.25rem); line-height: 1.8; }
 .model-analysis-section .question-label,
 .model-analysis-section .key-finding strong { color: var(--accent); }
 .model-analysis-section .key-finding { margin-top: 22px; }
-.analysis-block { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.6fr); align-items: center; gap: 42px; margin: 0 auto 70px; }
+.analysis-block { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.6fr); align-items: center; gap: 42px; max-width: var(--prose-width); margin: 0 auto 70px; }
 .external-analysis-block { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
 .segmentation-analysis-block { display: flow-root; }
 .segmentation-tumor { clear: both; }
@@ -110,21 +111,21 @@ section h2 { margin: 0; text-align: center; font-size: clamp(1.55rem, 2.5vw, 2.1
 .case-note { margin: 0; padding: 0 28px 21px; color: var(--muted); font-size: .85rem; text-align: center; }
 
 .ideas-section, .method-section { padding-bottom: 105px; }
-.motivation, .method-text { max-width: 1010px; margin: 0 auto 39px; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.05rem, 1.55vw, 1.25rem); line-height: 1.8; }
+.motivation, .method-text { max-width: var(--prose-width); margin: 0 auto 39px; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.05rem, 1.55vw, 1.25rem); line-height: 1.8; }
 .figure-one { max-width: 880px; margin: 0 auto; }
 .method-figure { max-width: 1010px; margin: 0 auto; }
 .figure-one img, .method-figure img { display: block; width: 100%; height: auto; border: 1px solid #eceef1; }
 .figure-one figcaption { margin-top: 11px; text-align: center; color: var(--muted); font-size: .85rem; }
 .coupled-title-accent { background: linear-gradient(105deg, #7659a8, #287f8a); color: transparent; background-clip: text; -webkit-background-clip: text; }
-.coupled-questions-layout { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: start; gap: 42px; }
+.coupled-questions-layout { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: start; gap: 42px; max-width: var(--prose-width); margin: 0 auto; }
 .coupled-questions-figure { width: 100%; margin: 0; }
 .coupled-questions-figure img { display: block; width: 100%; height: auto; }
 .coupled-questions-copy { display: grid; gap: 32px; min-width: 0; }
 .coupled-question h3 { margin: 0 0 14px; font-size: clamp(1.3rem, 2vw, 1.7rem); line-height: 1.28; letter-spacing: -0.02em; }
 .coupled-question p, .coupled-latentkan-solution, .coupled-questions-summary { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.05rem, 1.55vw, 1.25rem); line-height: 1.8; }
 .coupled-question p + p { margin-top: 12px; }
-.coupled-latentkan-solution { margin-top: 14px; }
-.coupled-questions-summary { margin-top: 12px; text-align: left; }
+.coupled-latentkan-solution { max-width: var(--prose-width); margin: 14px auto 0; }
+.coupled-questions-summary { max-width: var(--prose-width); margin: 12px auto 0; text-align: left; }
 .coupled-flowcr-accent { color: #287f8a; }
 .coupled-latentkan-accent { color: #a95a5f; }
 
